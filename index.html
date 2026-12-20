@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Since 01:08 ♡</title>
+  <meta name="description" content="A little digital time capsule for the moment she said yes.">
+  <meta name="theme-color" content="#14060c">
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>♡</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="is-locked">
+
+  <!-- Ambient background: stars and a few tiny hearts are added by script.js -->
+  <div class="sky" id="sky" aria-hidden="true"></div>
+
+  <!-- ===== Password screen ===== -->
+  <main class="lock" id="lock">
+    <form class="lock__card" id="lockForm" autocomplete="off">
+      <h1 class="lock__title">Since 01:08 <span class="heart">♡</span></h1>
+      <p class="lock__text">Some memories deserve their own little corner.</p>
+      <label class="sr-only" for="pw">Password</label>
+      <input class="lock__input" id="pw" type="password" placeholder="Password" autocomplete="off" required aria-describedby="pwError">
+      <p class="lock__error" id="pwError" role="alert" aria-live="polite"></p>
+      <button class="btn" type="submit">Open our little world.</button>
+    </form>
+  </main>
+
+  <!-- ===== Site ===== -->
+  <div class="site" id="site" hidden>
+
+    <header class="nav" id="nav">
+      <a class="nav__brand" href="#moment" aria-label="Since 01:08, back to the top">01:08 <span class="heart">♡</span></a>
+      <nav aria-label="Sections">
+        <ul class="nav__list">
+          <li><a href="#moment">The Moment</a></li>
+          <li><a href="#letter">A Letter</a></li>
+          <li><a href="#memories">Memories</a></li>
+          <li><a href="#surprise">Surprise</a></li>
+        </ul>
+      </nav>
+      <div class="music" id="music">
+        <input type="file" id="audioFile" accept="audio/*" hidden>
+        <button class="music__btn" id="audioChoose" type="button" aria-label="Choose a music file">♪ Choose music</button>
+        <button class="music__btn" id="audioToggle" type="button" aria-label="Play music" hidden>▶ Play</button>
+        <audio id="audio" loop preload="none"></audio>
+      </div>
+    </header>
+
+    <!-- The Moment -->
+    <section class="hero section" id="moment">
+      <div class="deco deco--hero" data-icon="giggle" aria-hidden="true"></div>
+      <p class="deco__cap" aria-hidden="true">khi khi khi</p>
+      <p class="eyebrow" id="heroDate"></p>
+      <h2 class="hero__title">She said yes.</h2>
+      <p class="hero__text" id="heroText"></p>
+
+      <div class="timer" role="timer" aria-label="Time since the moment she said yes">
+        <p class="timer__label" id="timerLabel">Since 1:08 PM, 16 December 2026</p>
+        <div class="timer__grid">
+          <div class="timer__cell"><span class="timer__num" id="tDays">0</span><span class="timer__unit">Days</span></div>
+          <div class="timer__cell"><span class="timer__num" id="tHours">00</span><span class="timer__unit">Hours</span></div>
+          <div class="timer__cell"><span class="timer__num" id="tMins">00</span><span class="timer__unit">Minutes</span></div>
+          <div class="timer__cell"><span class="timer__num" id="tSecs">00</span><span class="timer__unit">Seconds</span></div>
+        </div>
+        <p class="timer__sub">Indian Standard Time · IST (UTC+05:30)</p>
+      </div>
+    </section>
+
+    <!-- Letter -->
+    <section class="section" id="letter">
+      <div class="deco" data-icon="letter" aria-hidden="true"></div>
+      <h2 class="section__title">A letter for you</h2>
+      <article class="letter">
+        <div class="letter__body" id="letterBody"></div>
+        <p class="letter__sign" id="letterSign"></p>
+      </article>
+      <div class="letter__tools">
+        <button class="link-btn" id="editLetter" type="button" aria-pressed="false">Edit letter</button>
+        <button class="link-btn" id="resetLetter" type="button" hidden>Reset to original</button>
+      </div>
+      <p class="note" id="editNote" hidden>Edits are saved only in this browser. To change the letter for everyone, edit <code>config.js</code>.</p>
+    </section>
+
+    <!-- Memories -->
+    <section class="section" id="memories">
+      <h2 class="section__title">Our memories</h2>
+      <ol class="timeline" id="timeline"></ol>
+    </section>
+
+    <!-- Surprise -->
+    <section class="section section--center" id="surprise">
+      <div class="deco" data-icon="gift" aria-hidden="true"></div>
+      <h2 class="section__title">A tiny surprise</h2>
+      <button class="btn" id="surpriseBtn" type="button" aria-expanded="false" aria-controls="surpriseBox">Open your surprise ♡</button>
+      <div class="surprise" id="surpriseBox" aria-hidden="true">
+        <div class="surprise__inner"><p id="surpriseText"></p></div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <p>Since 01:08 <span class="heart">♡</span></p>
+    </footer>
+  </div>
+
+  <script src="config.js"></script>
+  <script src="memories/memories.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
