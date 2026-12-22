@@ -14,7 +14,7 @@ window.SITE_CONFIG = {
      Option B (slightly less obvious): set `passwordHash` to the SHA-256 hex
      of your password in lowercase (see README.md) and set `password` to "".
      Set both to "" to disable the password screen. */
-  password: "change-me",
+  password: "Yagya",
   passwordHash: "",
 
   /* ---------- The moment ----------
